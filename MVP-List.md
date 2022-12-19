@@ -21,6 +21,6 @@ Team Viewer is a platform where high school basketball players looking for expos
 * Logged in users with authorization to team can add players to their rosters as well as edit their players
 * All users can view all players
 
-##5. Stats
+## 5. Stats
 * Logged in users with authorization to team can edit stats of each individual player
 * All users can view all stats
