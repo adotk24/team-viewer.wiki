@@ -12,13 +12,14 @@
 
 * When user logs out, they should be redirected to the original splash page.
 
-## Schools
+## Schedule
 
-* Any user is allowed to view schools.
+* Any user is allowed to view schedule.
 
-* Logged in user can create a new school.
+* Logged in user can create a new schedule.
 
-* Logged in user with an already created school can edit information about the school.
+* Logged in user with an already created school can edit information about the schedule as well as delete.
+* Any stats for individual players listed in the game log of a schedule should appear on the players individual page.
 
 ## Teams
 
@@ -28,13 +29,15 @@
 
 * Logged in users with an already created team can edit information about the team.
 
+* Logged in users can delete a team they have already created. 
+
 ## Players
 
 * Any user is allowed to view players.
 
 * Logged in users can create a player as long as they have a team to set it to.
 
-* Logged in users with an already created player can edit the information about them.
+* Logged in users with an already created player can edit the information about them as well as delete them.
 
 ## Stats
 
@@ -42,7 +45,7 @@
 
 * Logged in users can create stats for players as long as they have a player to give the stats to.
 
-* Logged in users with an already created player can edit the statistics about them.
+* Logged in users with an already created player can edit the statistics about them as well as delete them.
 
 
 
