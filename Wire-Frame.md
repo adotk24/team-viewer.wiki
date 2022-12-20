@@ -1,9 +1,5 @@
-Landing Page
-
-![Screenshot 2022-12-19 175431](https://user-images.githubusercontent.com/105035447/208550864-67212dcb-7bfb-4e81-a203-4e4c6d7150cc.png)
-
-List Pages (same for schools, teams, and players)
-![Screenshot 2022-12-19 175745](https://user-images.githubusercontent.com/105035447/208550871-fa7263ca-5ff6-442b-bddb-73b2b6b82ade.png)
-
-Form Pages (same for schools, teams, and players)
-![Screenshot 2022-12-19 175841](https://user-images.githubusercontent.com/105035447/208550875-279a9580-7f0a-484b-a46c-feb5f8040260.png)
+![Screenshot 2022-12-20 062937](https://user-images.githubusercontent.com/105035447/208667703-19f6d9f9-3250-47e3-95b0-48f1814bc2dd.png)
+![Screenshot 2022-12-20 062606](https://user-images.githubusercontent.com/105035447/208667710-ed6799b1-7f05-4984-be42-cefb7d681b31.png)
+![Screenshot 2022-12-20 062046](https://user-images.githubusercontent.com/105035447/208667715-6ca74551-df34-432b-b126-ac619dfaea60.png)
+![Screenshot 2022-12-20 061603](https://user-images.githubusercontent.com/105035447/208667723-ebbabe7d-9246-4f7a-a776-e78846d40c61.png)
+![Screenshot 2022-12-19 175745](https://user-images.githubusercontent.com/105035447/208667733-a514c9a2-7ac0-41bc-9ffc-82ff524cead1.png)
